@@ -13,7 +13,7 @@ reload;
 
 
 - Install homebrew
-  - `brew install nodejs python3 git git-lfs`
+  - `brew install nodejs python3 git git-lfs entr`
   - `pip3 install neovim`
   - `brew install coreutils findutils gnu-tar gnu-sed gawk gnutls gnu-indent gnu-getopt grep`
     - https://apple.stackexchange.com/a/69332
