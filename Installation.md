@@ -1,4 +1,4 @@
-From bash
+## Install (bash)
 
 ```bash
 cd ~;
@@ -8,3 +8,36 @@ source ~/repos/dotfiles/.config/.aliasrc;
 dots checkout -- .;
 reload;
 ```
+
+## For Mac (manual)
+
+
+- Install homebrew
+  - `brew install nodejs python3 git git-lfs`
+  - `pip3 install neovim`
+  - `brew install coreutils findutils gnu-tar gnu-sed gawk gnutls gnu-indent gnu-getopt grep`
+    - https://apple.stackexchange.com/a/69332
+- Checkout dotfiles repo
+  - Follow above steps
+- Open 10 workspaces
+- Settings -> Trackpad -> Scroll & Zoom -> Natural scrolling
+- Settings -> Keyboard
+  - Key repeat rate -> Fast
+  - Delay until repeat -> Short
+- Settings -> Keyboard -> Keyboard Shortcuts -> Modifier Keys
+  - Control -> Command
+  - Option -> Control
+  - Command -> Option
+- Settings -> Keyboard -> Keyboard Shortcuts -> Mission Control
+  - Enable all "Switch to Desktop N"
+- Install Chrome
+  - Install lastpass
+  - Install adblock
+- Install iterm2
+  - iTerm2 -> Settings -> Keys -> Remap Modifiers
+    - Left and Right Command -> Control
+- Install Tiles
+  - Set to run on startup
+- ssh keys
+  - Github
+  - VMs
