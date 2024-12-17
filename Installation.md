@@ -28,8 +28,14 @@ reload;
   - Control -> Command
   - Option -> Control
   - Command -> Option
+  - For Kinesis:
+    - Control -> Command
+    - Option -> Option
+    - Command -> Control
 - Settings -> Keyboard -> Keyboard Shortcuts -> Mission Control
   - Enable all "Switch to Desktop N"
+- Settings -> Mission Control
+  - Disable "Automatically rearrange Spaces based on most recent use"
 - Install Chrome
   - Install lastpass
   - Install adblock
